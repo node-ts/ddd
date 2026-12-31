@@ -1,5 +1,15 @@
 # @node-ts/ddd
 
+> **This package has moved.** `@node-ts/ddd` 1.0 is a rewrite, and is developed in [node-ts/bus](https://github.com/node-ts/bus/tree/master/packages/ddd). This repository holds the code of 0.x and is archived.
+>
+> - It works with any ORM or database, and without a DI container or a message bus.
+> - [Read the guide](https://node-ts.github.io/bus/ddd), or [start with the tutorial](https://node-ts.github.io/bus/ddd/tutorial).
+> - [Upgrade from 0.x](https://node-ts.github.io/bus/ddd/upgrading).
+> - [Report an issue](https://github.com/node-ts/bus/issues).
+
+The rest of this page is about 0.x.
+
+
 
 
 Domain driven design (DDD) is an approach to software design that values simplicity and modeling code as closely to the business domain as possible. This results in code that can be easily understood by the business and evolved as the needs of the business domain change.
